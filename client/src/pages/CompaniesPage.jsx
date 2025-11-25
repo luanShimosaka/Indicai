@@ -34,7 +34,7 @@ const CompaniesPage = () => {
             {/* Benefits Section */}
             <section className="how-it-works">
                 <div className="container">
-                    <h2 className="section-title">POR QUE USAR O <br /> <span style={{color: 'var(--accent-navy)'}}><span style={{color: '#333'}}>INDIC</span><span style={{color: 'var(--primary-green)'}}>AI</span> EMPRESAS?</span></h2>
+                    <h2 className="section-title">POR QUE USAR O <br /> <span style={{color: 'var(--accent-navy)'}}><span style={{color: '#DAA520'}}>INDIC</span><span style={{color: 'var(--primary-green)'}}>AI</span> EMPRESAS?</span></h2>
                     <div className="steps-grid">
                         <div className="step-card" style={{backgroundColor: 'white', color: 'var(--text-dark)', border: '1px solid #eee', boxShadow: '0 10px 30px rgba(0,0,0,0.05)'}}>
                             <div className="step-icon"><i className="fas fa-funnel-dollar"></i></div>

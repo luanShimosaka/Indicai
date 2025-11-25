@@ -7,7 +7,7 @@ const LandingPage = () => {
             <section className="hero">
                 <div className="container hero-content">
                     <div className="hero-text">
-                        <h1>GANHE UMA <span style={{color: 'var(--primary-green)'}}>RENDA EXTRA INDICANDO</span> SERVIÇOS COM O <span style={{color: '#333'}}>INDIC</span><span style={{color: 'var(--primary-green)'}}>AI</span></h1>
+                        <h1>GANHE UMA <span style={{color: 'var(--primary-green)'}}>RENDA EXTRA INDICANDO</span> SERVIÇOS COM O <span style={{color: '#DAA520'}}>INDIC</span><span style={{color: 'var(--primary-green)'}}>AI</span></h1>
                         <p>Indique pessoas para serviços como plano de saúde, seguro de vida, e mais. Quando elas fecharem, você recebe uma comissão direto no Pix. Acompanhe tudo por um painel exclusivo e gratuito.</p>
                         <br />
                         <a href="#cadastro" className="btn btn-cta">QUERO SER UM INDICADOR</a>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conta Ativada - INDICAI</title>
+    <style>
+        /* Reset styles */
+        body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+        table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+        img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+        table { border-collapse: collapse !important; }
+        body { height: 100% !important; margin: 0 !important; padding: 0 !important; width: 100% !important; font-family: 'Arial', sans-serif; }
+        
+        /* Custom styles */
+        .wrapper { width: 100%; table-layout: fixed; background-color: #f4f4f4; padding-bottom: 40px; }
+        .main-table { background-color: #ffffff; margin: 0 auto; width: 100%; max-width: 600px; border-spacing: 0; font-family: 'Arial', sans-serif; color: #333333; }
+        .btn-cta {
+            background-color: #32CD32; /* Bright Green */
+            color: #ffffff !important;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            font-size: 16px;
+            text-transform: uppercase;
+        }
+        .footer {
+            background-color: #32CD32;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            font-size: 12px;
+        }
+        .footer a { color: #ffffff; text-decoration: underline; }
+        .highlight-box {
+            background-color: #f9f9f9;
+            border-left: 4px solid #32CD32;
+            padding: 15px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f4f4f4;">
+
+    <table class="wrapper" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+            <td align="center">
+                <table class="main-table" cellpadding="0" cellspacing="0" border="0">
+                    
+                    <!-- Header -->
+                    <tr>
+                        <td style="position: relative; overflow: hidden;">
+                            <div style="background-color: #ffffff; padding: 20px 40px;">
+                                <!-- Logo -->
+                                <div style="font-size: 24px; font-weight: 900; color: #DAA520; letter-spacing: -1px;">
+                                    INDIC<span style="color: #4CAF50;">AI</span>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Content Section -->
+                    <tr>
+                        <td style="padding: 0 40px 20px 40px;">
+                            <h1 style="font-size: 28px; font-weight: bold; margin-bottom: 10px; color: #000;">Olá, {{name}}!</h1>
+                            
+                                Parabéns! Seu cadastro foi validado e sua conta no <span style="color: #DAA520; font-weight: bold;">INDIC</span><span style="color: #4CAF50; font-weight: bold;">AI</span> já está ativa.
+                            </p>
+                            
+                            <p style="font-size: 16px; line-height: 1.5; margin-bottom: 20px; color: #555;">
+                                Agora você já pode acessar o painel exclusivo, acompanhar suas indicações, consultar seus ganhos e baixar materiais de divulgação.
+                            </p>
+                            
+                            <p style="font-size: 16px; font-weight: bold; margin-bottom: 10px; color: #333;">
+                                Aqui estão os seus dados de acesso:
+                            </p>
+                            
+                            <div class="highlight-box">
+                                <p style="margin: 5px 0; font-size: 15px;">🔑 <strong>Login (e-mail):</strong> {{email}}</p>
+                                <p style="margin: 5px 0; font-size: 15px;">🔐 <strong>Senha provisória:</strong> {{password}}</p>
+                            </div>
+
+                            <p style="font-size: 16px; line-height: 1.5; margin-bottom: 20px; color: #555;">
+                                Para acessar, clique no botão abaixo e faça login no sistema:
+                            </p>
+
+                            <!-- CTA Button -->
+                            <table cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td align="left" style="padding-bottom: 30px;">
+                                        <a href="http://localhost:5173/login" class="btn-cta">Acessar meu painel</a>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            <p style="font-size: 14px; line-height: 1.4; margin-bottom: 10px; color: #666;">
+                                Se tiver qualquer dúvida, nossa equipe de suporte está à disposição para ajudar!
+                            </p>
+                            <p style="font-size: 14px; line-height: 1.4; margin-bottom: 10px; color: #666;">
+                                Fale com a gente pelo WhatsApp <strong>(11) 98000-0000</strong> ou responda a este e-mail.
+                            </p>
+                            
+                            <p style="font-size: 14px; line-height: 1.4; margin-top: 20px; color: #333;">
+                                Seja bem-vindo(a) novamente ao <span style="color: #DAA520; font-weight: bold;">INDIC</span><span style="color: #4CAF50; font-weight: bold;">AI</span> — juntos vamos transformar conexões em oportunidades!
+                            </p>
+                            
+                            <p style="font-size: 14px; margin-top: 20px; font-weight: bold; color: #333;">
+                                Atenciosamente,<br>
+                                Equipe <span style="color: #DAA520; font-weight: bold;">INDIC</span><span style="color: #4CAF50; font-weight: bold;">AI</span>
+                            </p>
+                        </td>
+                    </tr>
+
+                    <!-- Decorative Bottom Shape (Pink Triangle simulation) -->
+                    <tr>
+                        <td height="50" style="background: linear-gradient(to right bottom, #ffffff 50%, #FF00FF 50%);"></td>
+                    </tr>
+
+                    <!-- Footer -->
+                    <tr>
+                        <td class="footer">
+                            <p style="margin: 0; font-weight: bold; font-size: 14px;">
+                                Se tiver qualquer dúvida, nossa equipe está pronta para ajudar!
+                            </p>
+                            <p style="margin: 5px 0 0 0;">
+                                Basta responder a este e-mail ou entrar em contato pelo WhatsApp (11) 98000-0000 — estamos aqui para apoiar seu sucesso.
+                            </p>
+                        </td>
+                    </tr>
+                    <!-- Bottom Pink Strip -->
+                    <tr>
+                        <td height="10" style="background-color: #FF00FF;"></td>
+                    </tr>
+
+                </table>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

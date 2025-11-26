@@ -5,7 +5,7 @@ const Footer = () => {
     const location = useLocation();
     const isCompaniesPage = location.pathname === '/companies';
 
-    if (location.pathname === '/ativar-conta') {
+    if (location.pathname === '/ativar-conta' || location.pathname === '/cadastro-completo') {
         return null;
     }
 

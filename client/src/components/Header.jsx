@@ -5,6 +5,7 @@ const Header = () => {
     const location = useLocation();
     const isCompaniesPage = location.pathname === '/companies';
     const isActivationPage = location.pathname === '/ativar-conta';
+    const isRegisterPage = location.pathname === '/cadastro-completo';
 
     return (
         <header>
@@ -23,7 +24,7 @@ const Header = () => {
                     )}
                 </div>
                 <nav>
-                    {!isActivationPage && (
+                    {!isActivationPage && !isRegisterPage && (
                         isCompaniesPage ? (
                             <Link to="/" className="btn" style={{color: 'var(--accent-navy)', border: '1px solid var(--accent-navy)'}}>
                                 Sou Indicador

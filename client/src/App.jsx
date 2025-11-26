@@ -5,6 +5,7 @@ import Footer from './components/Footer';
 import LandingPage from './pages/LandingPage';
 import CompaniesPage from './pages/CompaniesPage';
 import ActivationPage from './pages/ActivationPage';
+import RegisterPage from './pages/RegisterPage';
 import './index.css';
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
           <Route path="/" element={<LandingPage />} />
           <Route path="/companies" element={<CompaniesPage />} />
           <Route path="/ativar-conta" element={<ActivationPage />} />
+          <Route path="/cadastro-completo" element={<RegisterPage />} />
         </Routes>
         <Footer />
       </div>

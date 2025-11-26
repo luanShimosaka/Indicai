@@ -104,7 +104,7 @@ const ActivationPage = () => {
                         Clique no botão abaixo para fazer seu cadastro completo e liberar seu painel de Indicador.
                     </p>
                     
-                    <a href="#" className="btn" style={{ 
+                    <Link to="/cadastro-completo" className="btn" style={{ 
                         backgroundColor: '#32CD32', 
                         color: 'white', 
                         padding: '20px 40px', 
@@ -112,10 +112,12 @@ const ActivationPage = () => {
                         borderRadius: '50px',
                         boxShadow: '0 10px 25px rgba(50, 205, 50, 0.4)',
                         textTransform: 'uppercase',
-                        letterSpacing: '1px'
+                        letterSpacing: '1px',
+                        display: 'inline-block',
+                        textDecoration: 'none'
                     }}>
                         FAZER MEU CADASTRO COMPLETO AGORA
-                    </a>
+                    </Link>
                 </div>
 
                 <div style={{ fontSize: '0.8rem', color: '#999', paddingBottom: '20px' }}>

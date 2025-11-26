@@ -5,6 +5,10 @@ const Footer = () => {
     const location = useLocation();
     const isCompaniesPage = location.pathname === '/companies';
 
+    if (location.pathname === '/ativar-conta') {
+        return null;
+    }
+
     return (
         <section className="footer-cta" id={isCompaniesPage ? "cadastro-empresa" : "cadastro"}>
             <div className="container footer-content">

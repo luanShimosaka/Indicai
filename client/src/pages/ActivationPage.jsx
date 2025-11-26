@@ -12,7 +12,7 @@ const ActivationPage = () => {
                 {/* Header Section */}
                 <h1 style={{ fontSize: '2rem', fontWeight: '900', color: '#000', lineHeight: '1.2', marginBottom: '1rem', textTransform: 'uppercase' }}>
                     VOCÊ ESTÁ A UM PASSO DE COMEÇAR A <br />
-                    GANHAR COMISSÕES COM O <span style={{ color: '#32CD32' }}>INDICAI</span>
+                    GANHAR COMISSÕES COM O <span style={{ color: '#DAA520' }}>INDIC</span><span style={{ color: '#32CD32' }}>AI</span>
                 </h1>
 
                 <div style={{ marginBottom: '2rem' }}>

@@ -4,6 +4,7 @@ import { Link, useLocation } from 'react-router-dom';
 const Header = () => {
     const location = useLocation();
     const isCompaniesPage = location.pathname === '/companies';
+    const isActivationPage = location.pathname === '/ativar-conta';
 
     return (
         <header>
@@ -22,14 +23,16 @@ const Header = () => {
                     )}
                 </div>
                 <nav>
-                    {isCompaniesPage ? (
-                        <Link to="/" className="btn" style={{color: 'var(--accent-navy)', border: '1px solid var(--accent-navy)'}}>
-                            Sou Indicador
-                        </Link>
-                    ) : (
-                        <Link to="/companies" className="btn" style={{color: 'var(--dark-green)', border: '1px solid var(--dark-green)'}}>
-                            Para Empresas
-                        </Link>
+                    {!isActivationPage && (
+                        isCompaniesPage ? (
+                            <Link to="/" className="btn" style={{color: 'var(--accent-navy)', border: '1px solid var(--accent-navy)'}}>
+                                Sou Indicador
+                            </Link>
+                        ) : (
+                            <Link to="/companies" className="btn" style={{color: 'var(--dark-green)', border: '1px solid var(--dark-green)'}}>
+                                Para Empresas
+                            </Link>
+                        )
                     )}
                 </nav>
             </div>

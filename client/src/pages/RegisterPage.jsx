@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import SuccessModal from '../components/SuccessModal';
 
 const RegisterPage = () => {
     const [formData, setFormData] = useState({
@@ -9,6 +10,7 @@ const RegisterPage = () => {
         password: '',
         termsAccepted: false
     });
+    const [showModal, setShowModal] = useState(true);
 
     const handleChange = (e) => {
         const { name, value, type, checked } = e.target;
@@ -20,7 +22,12 @@ const RegisterPage = () => {
 
     const handleSubmit = (e) => {
         e.preventDefault();
-        alert('Cadastro enviado para análise!');
+    const handleSubmit = (e) => {
+        e.preventDefault();
+        // alert('Cadastro enviado para análise!');
+        setShowModal(true);
+        // Here we would handle the file uploads and form submission to the backend
+    };
         // Here we would handle the file uploads and form submission to the backend
     };
 
@@ -286,6 +293,13 @@ const RegisterPage = () => {
                 didn't provide the 3D asset file specifically, but the reference shows it. 
                 I will skip the 3D icon to keep it clean or use a simple placeholder if needed. */}
             
+            {/* Success Modal */}
+            <SuccessModal 
+                isOpen={showModal} 
+                userName="Yan Oliveira" 
+                onClose={() => setShowModal(false)}
+            />
+
         </div>
     );
 };
